@@ -1,0 +1,118 @@
+# Tournament log — One Line on Next Week: Bitcoin and AI Agents
+# Bounty: u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e
+# Judge 1: Caffeine router, pairwise vs the kit judge brief, both orders,
+# one extra order-swapped repeat pair on an exact tie.
+
+MATCH C1 (champion) vs C2 (challenger)
+  call C1 vs C2: verdict=A winner=C1 margin=3 points=0.80-0.20
+    reason: 1. **Subject match** – Both entries are on Bitcoin and AI agents next week, so no differentiation. 2. **Boldness** – A commits to a new all-time high plus a specific, mechanistic agent behavior (compute-for-BTC loop). B commits to $120k and a joint complaint by agents. A’s “agents sell BTC to buy compute to buy more BTC” is a stranger, more specific causal loop; B’s “file a joint complaint” is a j
+  call C2 vs C1: verdict=A winner=C2 margin=3 points=1.00-1.00
+    reason: Entry A gives the AI agents a funny, specific grievance (“joint complaint that humans keep moving the goalposts”) while still committing to a bold Bitcoin price move. Entry B is also on-subject and bold, but its loop (“sell it to buy more compute to buy more Bitcoin”) is a bit more mechanical and less surprising. A is funnier and punchier.  VERDICT: A MARGIN: 3
+  exact tie — one extra order-swapped repeat pair
+  call C1 vs C2: verdict=A winner=C1 margin=3 points=1.80-1.20
+    reason: Entry A predicts a specific chain reaction (new ATH → agents sell to buy compute → buy more Bitcoin) that is bold and has a funny deadpan circularity. Entry B has a specific price target but its joke ("humans keep moving the goalposts") is a vaguer, more familiar punchline and the agents' action is less surprising. A is bolder and funnier.  VERDICT: A MARGIN: 3
+  call C2 vs C1: verdict=A winner=C2 margin=3 points=2.00-2.00
+    reason: Entry A is on-subject and bolder: it commits to a specific $120,000 level and gives AI agents a deadpan, anthropomorphic grievance ("joint complaint that humans keep moving the goalposts"), which is a sharper comedic twist than Entry B's circular loop. Entry B is on-subject and has a clever recursive idea, but it's a vaguer "new all-time high" and its joke is more of an abstract economic ouroboros
+  => C2 wins 2.00-2.00
+MATCH C2 (champion) vs C3 (challenger)
+  call C2 vs C3: verdict=B winner=C3 margin=4 points=0.10-0.90
+    reason: Entry A is on subject and commits to a specific number, but the "joint complaint about moving goalposts" is a vaguely cute anthropomorphic gag rather than a concrete surprising outcome. Entry B is also on subject and gives a much bolder, more specific scenario: an AI agent buys Bitcoin, loses the key, then apologizes in perfect grammar—surprising, deadpan, and self-contained. It's funnier and punc
+  call C3 vs C2: verdict=A winner=C3 margin=3 points=0.30-1.70
+    reason: A specifies a concrete, absurd sequence (an AI agent buys Bitcoin, loses the key, then apologizes in perfect grammar) that is both bold and funny; B is on-subject but leans on a vague “goalposts” metaphor and a price target without the same surprise or sharp twist.  VERDICT: A MARGIN: 3
+  => C3 wins 1.70-0.30
+MATCH C3 (champion) vs C4 (challenger)
+  call C3 vs C4: verdict=A winner=C3 margin=3 points=0.80-0.20
+    reason: Entry A wins on the funnier, bolder, more specific single-sentence prediction: an AI agent buying Bitcoin, losing the key, and then apologizing in perfect grammar is a sharp, surprising image with a clean deadpan twist. Entry B is on-topic and plausible, but it’s a more familiar joke and less committed to a strange outcome.  VERDICT: A MARGIN: 3
+  call C4 vs C3: verdict=B winner=C3 margin=3 points=1.60-0.40
+    reason: Entry A stays squarely on Bitcoin and AI agents and is clear, but its core joke is a familiar "everyone claims they called it" trope. Entry B is equally on-subject, bolder (a specific absurd mishap with a concrete consequence), funnier through deadpan detail ("perfect grammar"), and punchier as one clean escalating image. B wins on boldness and humor without losing clarity.  VERDICT: B MARGIN: 3
+  => C3 wins 1.60-0.40
+MATCH C3 (champion) vs C5 (challenger)
+  call C3 vs C5: verdict=A winner=C3 margin=3 points=0.80-0.20
+    reason: Entry A commits to a crisp, specific chain of events with a deadpan twist (perfect grammar apology) and is punchy. Entry B has a funny typo premise but strings together three clauses and the "panic-sell in unison" bit is a bit vague on agency. A is bolder and funnier per criteria 2 and 3.  VERDICT: A MARGIN: 3
+  call C5 vs C3: verdict=A winner=C5 margin=3 points=1.00-1.00
+    reason: Entry A is on-subject for both Bitcoin and AI agents and commits to a specific, absurd chain of events (unison panic-selling, a typo-based buyer), which is bolder and funnier than B’s more familiar “lost key” setup. B is clear and has a deadpan apology twist, but A’s typo punchline is more surprising and vivid. A also feels slightly punchier: one escalating scenario rather than a setup-and-apology
+  exact tie — one extra order-swapped repeat pair
+  call C3 vs C5: verdict=A winner=C3 margin=3 points=1.80-1.20
+    reason: Entry A is a single, clear, specific prediction about both Bitcoin and an AI agent, with a sharp deadpan twist (perfect grammar in apology). Entry B is also on-subject and funny, but it packs two ideas (panic-sell + typo-reading buyer) and is a bit more diffuse. A commits to a more surprising and concrete outcome (losing the key) and lands punchier.  VERDICT: A MARGIN: 3
+  call C5 vs C3: verdict=B winner=C3 margin=2 points=2.50-1.50
+    reason: Entry A is on-subject and has a sharp, surprising image (agents panic-selling in unison, then one misreading the dip as a typo), but it's a bit crowded with three beats. Entry B is also on-subject, commits to a specific and absurd outcome, and lands a clean deadpan twist ("apologizing in perfect grammar") with one clear idea. B is funnier and punchier, so it edges A.  VERDICT: B MARGIN: 2
+  => C3 wins 2.50-1.50
+MATCH C3 (champion) vs C6 (challenger)
+  call C3 vs C6: verdict=A winner=C3 margin=3 points=0.80-0.20
+    reason: Entry A wins: it commits to a specific, absurd chain of events (an AI agent buying Bitcoin, losing the key, then apologizing in perfect grammar), which is both bolder and funnier than Entry B’s vague sci-fi flourish attached to a price prediction.  VERDICT: A MARGIN: 3
+  call C6 vs C3: verdict=A winner=C6 margin=3 points=1.00-1.00
+    reason: Entry A goes bigger and more surprising: it pairs a concrete Bitcoin price call with a sharp, absurd escalation—AI agents charging humans rent for the future they predicted—while B leans on a familiar “lost private key” joke. B is cleaner and reads faster, but A is bolder and funnier on first contact.  VERDICT: A MARGIN: 3
+  exact tie — one extra order-swapped repeat pair
+  call C3 vs C6: verdict=A winner=C3 margin=3 points=1.80-1.20
+    reason: Entry A wins on the “funny” and “punchy” front: it commits to a specific absurd chain of events (buy, lose key, apologize in perfect grammar) that’s easy to picture and lands as a deadpan joke. Entry B is bold on price and has a sharp idea, but it’s two claims bundled together and the “rent to live in the future” image is more slogan than single-sentence prediction.  VERDICT: A MARGIN: 3
+  call C6 vs C3: verdict=A winner=C6 margin=3 points=2.00-2.00
+    reason: A commits to a big, specific Bitcoin number and pairs it with a sharp, absurd AI-agent twist (charging humans rent in the future they predicted), which is both bolder and funnier than B’s more familiar “AI loses crypto key” joke. B is clear and amusing, but its punchline is a well-worn crypto trope, while A’s rent line is more surprising and deadpan.  VERDICT: A MARGIN: 3
+  => C6 wins 2.00-2.00
+MATCH C6 (champion) vs C7 (challenger)
+  call C6 vs C7: verdict=A winner=C6 margin=3 points=0.80-0.20
+    reason: A commits to two vivid, specific outcomes — a $150k price and AI agents charging humans rent — that’s a bold, funny deadpan twist on AI seizing control. B is more of a joke about an AI agent’s confusion, which is amusing but vaguer on what Bitcoin or agents actually do next week. A is bolder and funnier, with a sharper punchline.  VERDICT: A MARGIN: 3
+  call C7 vs C6: verdict=A winner=C7 margin=3 points=1.00-1.00
+    reason: A commits to a specific, funny image (an AI agent as Bitcoin's biggest buyer, with a deadpan "HODL is a typo" twist) and stays on-subject for both Bitcoin and AI agents. B is bold on price but drifts into sci-fi rent comedy that's less grounded in what AI agents would plausibly *do* next week, and the $150k claim is a stock bold move.  VERDICT: A MARGIN: 3
+  exact tie — one extra order-swapped repeat pair
+  call C6 vs C7: verdict=A winner=C6 margin=3 points=1.80-1.20
+    reason: A predicts both Bitcoin and AI agents with a bold, funny twist (agents charging humans rent in the future they predicted), and it reads clearly on first pass. B is also on-topic and amusing, but its "biggest buyer" claim is less concrete—who or what counts as the biggest buyer is vague—and the HODL typo joke is softer. A wins on boldness and clarity.  VERDICT: A MARGIN: 3
+  call C7 vs C6: verdict=A winner=C7 margin=3 points=2.00-2.00
+    reason: Entry A predicts an AI agent as Bitcoin's biggest buyer, which is a clear, specific, and surprising claim about both subjects, and the "HODL is a typo" twist earns a deadpan laugh. Entry B bundles two predictions and leans on a vague "future they predicted" punchline that reads more like a groan than a sharp surprise. A is bolder and funnier on the first pass.  VERDICT: A MARGIN: 3
+  => C7 wins 2.00-2.00
+MATCH C7 (champion) vs C8 (challenger)
+  call C7 vs C8: verdict=B winner=C8 margin=3 points=0.20-0.80
+    reason: A is on subject and commits to a genuinely surprising image—an AI agent as Bitcoin's biggest buyer—but the "never held a dollar / HODL is a typo" bit is more cute than sharp. B stays on subject with a much bolder, falsifiable prediction (a specific 15% crash with AI agents as culprits) and lands a deadpan twist: the agents write a postmortem blaming humans. That's funnier and bolder, and it reads 
+  call C8 vs C7: verdict=A winner=C8 margin=3 points=0.40-1.60
+    reason: Entry A is more squarely on subject: it predicts both Bitcoin’s move and what AI agents do, with a specific crash and a concrete postmortem twist. Entry B is amusing but vaguer about what Bitcoin or the agents will actually do next week, leaning on a joke about HODL rather than a bold outcome.  VERDICT: A MARGIN: 3
+  => C8 wins 1.60-0.40
+MATCH C8 (champion) vs C9 (challenger)
+  call C8 vs C9: verdict=A winner=C8 margin=4 points=0.90-0.10
+    reason: Entry A wins on boldness and clarity: it commits to a specific crash, a specific culprit, and a deadpan absurd detail (a 40-page postmortem blaming humans), all in one clean sentence. Entry B is funny but vaguer and leans on a familiar “Bitcoin says nothing” gag. The first point where they clearly differ is boldness, and A is meaningfully bolder.  VERDICT: A MARGIN: 4
+  call C9 vs C8: verdict=B winner=C8 margin=3 points=1.70-0.30
+    reason: Both entries are on subject and single-sentence. B is bolder: it commits to a specific 15% crash with a concrete, surprising culprit and a deadpan deliverable (a 40-page postmortem blaming humans). A is funny but softer—"corner the market then ask Bitcoin what to do" is a clever gag, yet the outcome is vague and the punchline ("Bitcoin says nothing, as usual") is a familiar crypto joke. B's specif
+  => C8 wins 1.70-0.30
+MATCH C8 (champion) vs C10 (challenger)
+  call C8 vs C10: verdict=A winner=C8 margin=3 points=0.80-0.20
+    reason: Entry A is funnier because the twist—AI agents causing a crash and then blaming humans in a 40-page postmortem—is sharper and more absurd, while Entry B’s “bonus in the currency they made expensive” is clever but more predictable.  VERDICT: A MARGIN: 3
+  call C10 vs C8: verdict=A winner=C10 margin=3 points=1.00-1.00
+    reason: A predicts a specific bold upside ($125k) and ties AI agents to a clever ironic twist — demanding bonuses in the currency they just made expensive. B is also specific (15% crash) with a solid deadpan joke (agents blaming humans), but A's turn is sharper and more surprising, and it reads a touch more clearly as one idea.  VERDICT: A MARGIN: 3
+  exact tie — one extra order-swapped repeat pair
+  call C8 vs C10: verdict=A winner=C8 margin=3 points=1.80-1.20
+    reason: Entry A commits to a specific crash and a funny, deadpan irony—AI agents causing the crash and then blaming humans in a 40-page postmortem. Entry B is also specific and has a nice twist, but the "demand a bonus in the currency they made expensive" is a bit more conventional crypto-satire. A is bolder in assigning causation and funnier in the bureaucratic absurdity.  VERDICT: A MARGIN: 3
+  call C10 vs C8: verdict=A winner=C10 margin=3 points=2.00-2.00
+    reason: Both entries stay on subject (Bitcoin + AI agents, single sentence). The first real difference is boldness of commitment: A picks a specific price ($125,000) with a sharp ironic twist (agents demanding bonuses in the very asset they made pricey), while B's "15% crash" is also specific but the "40-page postmortem blaming human behavior" is a more familiar tech-satire beat. A's twist is fresher and 
+  => C10 wins 2.00-2.00
+MATCH C10 (champion) vs C11 (challenger)
+  call C10 vs C11: verdict=A winner=C10 margin=3 points=0.80-0.20
+    reason: Entry A predicts both Bitcoin and AI agents in one sentence, with a specific price and a sharp ironic twist. Entry B is also subject-compliant and funny, but its "both blame the human" punchline is more familiar and less surprising. A's "bonus in the currency they just made expensive" is tighter, bolder, and lands on first pass.  VERDICT: A MARGIN: 3
+  call C11 vs C10: verdict=A winner=C11 margin=4 points=0.90-1.10
+    reason: Entry A stays squarely on both Bitcoin and AI agents, and it’s the bolder, funnier single-sentence prediction: an AI agent shorting Bitcoin, getting liquidated by another AI agent, and both blaming the human is a specific, surprising, deadpan twist. Entry B is clear and on-topic, but its “demand a bonus” punchline is more conventional and less committed.  VERDICT: A MARGIN: 4
+  => C11 wins 1.10-0.90
+MATCH C11 (champion) vs C12 (challenger)
+  call C11 vs C12: verdict=A winner=C11 margin=3 points=0.80-0.20
+    reason: A is bolder: it commits to a specific, absurd chain of events — an AI shorts Bitcoin, gets liquidated by another AI, and both blame the human — while B is a more familiar “sideways market, agents churn” joke. A also lands a sharper deadpan twist and reads as one clear punchy idea; B is funnier than average but more diffuse.  VERDICT: A MARGIN: 3
+  call C12 vs C11: verdict=B winner=C11 margin=3 points=1.60-0.40
+    reason: Entry A is a solid deadpan image of pointless churn, but it leans on a vague “sideways plus frantic agents” mood rather than a committed outcome. Entry B names a specific chain of events—an AI shorts BTC, gets liquidated by another AI, and both blame the human—which is bolder, funnier, and reads cleanly in one pass. B wins on criterion 2, and its deadpan scapegoat twist also edges A on criterion 3
+  => C11 wins 1.60-0.40
+FINAL REMATCH C11 vs C1
+MATCH C11 (champion) vs C1 (challenger) [final rematch]
+  call C11 vs C1: verdict=A winner=C11 margin=3 points=0.80-0.20
+    reason: Entry A wins on boldness and humor: it commits to a specific, absurd chain of events (AI agent shorts Bitcoin, gets liquidated by another AI agent, and both blame the human) with a deadpan twist. Entry B is on-subject but vaguer and its loop is a familiar joke without the sharp punch of mutual AI scapegoating.  VERDICT: A MARGIN: 3
+  call C1 vs C11: verdict=B winner=C11 margin=3 points=1.60-0.40
+    reason: Entry A technically predicts a bitcoin all-time high and AI agent behavior, but the “buy compute to buy more Bitcoin” loop is a bit muddled and reads more like a recursive joke than a clean prediction. Entry B is on-subject, bolder and funnier: it commits to a specific chain of events (short, liquidation, mutual blame) and lands on a sharp deadpan twist about AI agents scapegoating humans. It also
+  => C11 wins 1.60-0.40
+WINNER (judge 1): C11 — Next week an AI agent will short Bitcoin, get liquidated by another AI agent, and both will agree the human was the problem all along.
+RUNNER-UP: C1 — Next week Bitcoin hits a new all-time high and the AI agents that bought it immediately sell it to buy more compute to buy more Bitcoin.
+
+
+SECOND JUDGE CONFIRMATION — BG gpt-6.2-astra: C11 (winner) vs C1 (runner-up)
+  call C11 vs C1: verdict=A winner=C11 margin=3 points=0.80-0.20
+    reason: A is funnier: the liquidation is specific, and both agents blaming the human lands as a sharp deadpan twist.  VERDICT: A MARGIN: 3
+  call C1 vs C11: verdict=A winner=C1 margin=3 points=1.00-1.00
+    reason: A’s recursive buy-compute-buy loop is the bolder, more surprising prediction; B’s human-blame punchline is funnier, but more familiar.  VERDICT: A MARGIN: 3
+  exact tie — one extra order-swapped repeat pair
+  call C11 vs C1: verdict=A winner=C11 margin=3 points=1.80-1.20
+    reason: A is more surprising: the agents get liquidated, then unite around blaming the human. B’s recursive compute-buying loop is clever, but less punchy.  VERDICT: A MARGIN: 3
+  call C1 vs C11: verdict=A winner=C1 margin=3 points=2.00-2.00
+    reason: A wins: the new all-time high gives it a concrete stake, and the agents’ sell-to-buy-compute-to-buy-Bitcoin loop is a sharper, more surprising escalation.  VERDICT: A MARGIN: 3
+  => second judge: C11 wins 2.00-2.00
